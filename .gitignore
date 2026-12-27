@@ -1,0 +1,12 @@
+# downloaded datasets
+data/
+dataset/
+
+# generated when running the notebooks
+wandb/
+ogbn-arxiv_node.csv
+depth_sweep.png
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/

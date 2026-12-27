@@ -1,0 +1,9 @@
+numpy
+matplotlib
+pandas
+torch
+torchvision
+wandb
+torch-geometric
+ogb
+jupyterlab
