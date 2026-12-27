@@ -44,7 +44,7 @@ pip install -r requirements.txt
 jupyter lab
 ```
 
-- Project 1 runs on any laptop. The full set of experiments trains 4,500 tiny networks and takes several minutes.
+- Project 1 runs on any laptop. The full set of experiments trains 4,500 tiny networks, so it takes a while. For a quick look, lower `RUNS`.
 - Projects 2 and 3 are meant for a GPU. They download CIFAR-10 and `ogbn-arxiv` the first time.
 - `hyperparameter_sweeps.ipynb` logs its runs to Weights & Biases, so it asks for an account.
 
